@@ -19,11 +19,16 @@ public class SumValidation {
 			int amount = price * copies;
 			System.out.println(amount);
 			sum = sum + amount;
+			System.out.println("primer" + amount);
+			System.out.println("segundo" + amount);
+			System.out.println("Tercer"+ amount);
 			
 		}
 		System.out.println(sum);
 		int purchaseAmount =js.getInt("dashboard.purchaseAmount");
 		Assert.assertEquals(sum, purchaseAmount);
-		
+		System.out.println("Post 1");
+		System.out.println("Post 2");	
+		System.out.println("Post 3");
 	}
 }
